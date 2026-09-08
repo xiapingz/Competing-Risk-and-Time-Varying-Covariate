@@ -11,7 +11,7 @@ $$\text{cloglog}(x) = \ln\big(-\ln(1 - x)\big)$$
 
 Hazard function 
 
-$$\text{cloglog}\big(h_i(t)\big) = f_i(t) + \beta x_i(t) + \alpha_i$$
+$$\text{cloglog}\big(h_i(t)\big) = f(t) + \beta x_i(t) + \alpha_i$$
 
 Probability of event/censoring
 
